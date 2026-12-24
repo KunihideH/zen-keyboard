@@ -13,6 +13,36 @@
             key-positions = <28 29>;
             layers = <2>;
         };
+
+        MouseLeftClick {
+            bindings = <&mkp MB1>;
+            key-positions = <19 20>;
+        };
+
+        MouseMiddleClick {
+            bindings = <&mkp MB3>;
+            key-positions = <19 21>;
+        };
+
+        MouseRightClick {
+            bindings = <&mkp MB2>;
+            key-positions = <20 21>;
+        };
+
+        MouseClickLeft2 {
+            bindings = <&mkp LCLK>;
+            key-positions = <42 18>;
+        };
+
+        MouseClickMiddle2 {
+            bindings = <&mkp MCLK>;
+            key-positions = <42 20>;
+        };
+
+        MouseClickRight2 {
+            bindings = <&mkp RCLK>;
+            key-positions = <42 21>;
+        };
     };
 
     keymap {
@@ -20,19 +50,19 @@
 
         layer_0 {
             bindings = <
-&kp TAB    &kp Q       &kp W             &kp E     &kp R             &kp T  &kp Y              &kp U      &kp I  &kp O           &kp P           &kp BSPC
-&mo 5      &kp A       &kp S             &kp D     &kp F             &kp G  &kp H              &kp J      &kp K  &kp L           &kp MINUS       &kp ENTER
-&kp LSHFT  &kp Z       &kp X             &kp C     &kp V             &kp B  &kp DOUBLE_QUOTES  &kp AT     &kp N  &kp M           &kp COMMA       &kp DOT          &kp UP_ARROW  &mt RSHFT QUESTION
-&mo 2      &kp ESCAPE  &kp LEFT_CONTROL  &kp LALT  &kp LEFT_COMMAND  &mo 2  &kp SPACE          &kp SPACE  &mo 3  &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW
+&kp ESC    &kp Q         &kp W             &kp E     &kp R                    &kp T        &kp Y      &kp U            &kp I        &kp O           &kp P           &kp BSPC
+&kp LCTRL  &kp A         &kp S             &kp D     &kp F                    &kp G        &kp H      &kp J            &kp K        &kp L           &kp SEMI        &kp MINUS
+&kp LSHFT  &kp Z         &kp X             &kp C     &kp V                    &kp B        &kp SPACE  &kp BACKSPACE    &kp N        &kp M           &kp COMMA       &kp DOT          &kp UP_ARROW  &kp SLASH
+&kp TAB    &kp LEFT_WIN  &kp LEFT_CONTROL  &kp LALT  &kp LANG_ZENKAKUHANKAKU  &lt 1 SPACE  &kp ENTER  &lt 2 BACKSPACE  &lt 3 ENTER  &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW
             >;
         };
 
         layer_1 {
             bindings = <
-&trans  &trans  &trans  &trans  &trans  &trans  &trans                &mkp LCLK  &mo 4             &mkp RCLK  &trans                 &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &kp RG(LEFT_BRACKET)  &mkp MB1   &mkp MB3          &mkp MB2   &kp RG(RIGHT_BRACKET)  &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &trans                &trans     &kp LC(UP_ARROW)  &trans     &trans                 &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &trans                &trans     &trans            &trans     &trans                 &trans
+&trans  &kp NUMBER_1      &kp NUMBER_2      &kp NUMBER_3      &kp NUMBER_4      &kp N5      &kp NUMBER_6  &kp N7      &kp NUMBER_8      &kp N9      &kp N0       &trans
+&trans  &kp LS(NUMBER_1)  &kp LS(NUMBER_2)  &kp LS(NUMBER_3)  &kp LS(NUMBER_4)  &kp LS(N5)  &kp LS(N7)    &kp LS(N8)  &kp LS(N8)        &kp LS(N9)  &kp AT_SIGN  &kp MINUS
+&trans  &trans            &trans            &trans            &trans            &trans      &trans        &trans      &kp LC(UP_ARROW)  &trans      &trans       &trans     &trans  &trans
+&trans  &trans            &trans            &trans            &trans            &trans      &trans        &trans      &trans            &trans      &trans       &trans
             >;
         };
 
@@ -56,17 +86,17 @@
 
         layer_4 {
             bindings = <
-&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans  &mkp MB4   &trans     &mkp MB5   &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans  &mkp LCLK  &mkp MCLK  &mkp RCLK  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans     &trans     &trans     &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans     &trans     &trans     &trans  &trans
             >;
         };
 
         layer_5 {
             bindings = <
 &kp ESC  &kp F1  &kp F2  &kp F3  &kp F4  &kp F5  &kp F6  &kp F7  &kp F8  &kp F9  &kp F10  &kp F12
-&trans   &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans   &zen_unlock
+&trans   &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans   &trans
 &trans   &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans   &trans   &trans  &trans
 &trans   &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans   &trans
             >;
