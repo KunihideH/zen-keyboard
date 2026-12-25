@@ -23,7 +23,7 @@
             bindings = <&mkp MB3>;
             key-positions = <19 21>;
         };
-
+　
         MouseRightClick {
             bindings = <&mkp MB2>;
             key-positions = <20 21>;
